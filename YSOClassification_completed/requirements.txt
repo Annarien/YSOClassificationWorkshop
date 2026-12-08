@@ -1,6 +1,6 @@
 # Python packages needed for the Star Classification Workshop (Python 3.9 or newer)
 # Install them with:   pip install -r requirements.txt
-# Tested with Python 3.12 and the versions shown in brackets.
+# Tested with Python .12 3and the versions shown in brackets.
 
 numpy>=1.22        # (1.26.4) calculations and trendline fits
 pandas>=2.0        # (2.2.2)  reading and writing the summary spreadsheet
