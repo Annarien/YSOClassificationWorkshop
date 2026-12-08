@@ -1,0 +1,10 @@
+# macOS and Word clutter
+.DS_Store
+~$*
+
+# Python
+__pycache__/
+*.pyc
+
+# Log files are written fresh on every run of main.py
+logs/

@@ -1,0 +1,10 @@
+# Python packages needed for the Star Classification Workshop (Python 3.9 or newer)
+# Install them with:   pip install -r requirements.txt
+# Tested with Python 3.12 and the versions shown in brackets.
+
+numpy>=1.22        # (1.26.4) calculations and trendline fits
+pandas>=2.0        # (2.2.2)  reading and writing the summary spreadsheet
+openpyxl>=3.1      # (3.1.2)  lets pandas read and write .xlsx files
+matplotlib>=3.5    # (3.8.4)  all the plots
+astropy>=5.0       # (6.1.0)  opening the .fits images and their sky coordinates
+aplpy>=2.1         # (2.2.0)  drawing the YSOs over the sky images
