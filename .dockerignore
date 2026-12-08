@@ -1,0 +1,11 @@
+# Files that are not copied into the Docker image
+.git
+.gitignore
+.dockerignore
+Dockerfile
+Makefile
+**/.DS_Store
+**/~$*
+**/__pycache__
+**/logs
+WorkshopDocumentation
